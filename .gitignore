@@ -1,15 +1,30 @@
-# Datasets
-*.xlsx
-*.xls
-*.parquet
+# ---------------------------------------------------------
+# .gitignore - Thesis_Electricity_XAI
+# Ti DEN anevainei sto GitHub kai giati
+# ---------------------------------------------------------
 
-# Python
+# 1. Virtual environment (ksanaftiaxnetai apo to requirements.txt)
+.venv/
+.env
+
+# 2. Python / Jupyter temporary files
 __pycache__/
 *.pyc
-
-# Jupyter
 .ipynb_checkpoints/
 
-# Environment
-.env
-.venv/
+# 3. Dedomena: megala arxeia (power_data.xlsx = 214 MB > orio GitHub 100 MB)
+#    kai pithanws me periorismous xrhshs. Menoun mono topika.
+01_data/
+
+# 4. Apotelesmata kai montela: DEN dhmosieuontai (public repo).
+#    Periexoun metrikes ths PPC (pithanws DEH) kai paragontai apo ton kwdika.
+03_outputs/
+04_models/
+
+# 5. PDF (papers, ekfwnhsh): copyright / proswpika eggrafa
+*.pdf
+
+# 6. Word lock files kai arxeia systhmatos
+~$*
+Thumbs.db
+desktop.ini
