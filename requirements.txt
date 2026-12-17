@@ -1,0 +1,21 @@
+# requirements.txt - Thesis_Electricity_XAI
+# Packages used by the notebooks in 02_codes/.
+# Install (with .venv activated):  pip install -r requirements.txt
+
+# Data handling
+pandas          # dataframes (all notebooks)
+numpy           # numerical computations
+pyarrow         # read/write .parquet files
+openpyxl        # read power_data.xlsx (notebook 02)
+
+# Modelling and evaluation
+scikit-learn    # Ridge, HistGradientBoosting, metrics, TimeSeriesSplit
+scipy           # parameter distributions for RandomizedSearchCV (notebook 04)
+joblib          # save trained models
+
+# Plotting
+matplotlib      # EDA figures
+
+# Notebooks in VS Code and Git
+ipykernel       # lets VS Code run notebooks with the .venv interpreter
+nbstripout      # strips notebook outputs before each commit

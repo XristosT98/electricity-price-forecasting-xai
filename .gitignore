@@ -1,9 +1,9 @@
 # ---------------------------------------------------------
 # .gitignore - Thesis_Electricity_XAI
-# Ti DEN anevainei sto GitHub kai giati
+# Files that must NOT be pushed to GitHub, and why
 # ---------------------------------------------------------
 
-# 1. Virtual environment (ksanaftiaxnetai apo to requirements.txt)
+# 1. Virtual environment (rebuilt from requirements.txt)
 .venv/
 .env
 
@@ -12,19 +12,19 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 
-# 3. Dedomena: megala arxeia (power_data.xlsx = 214 MB > orio GitHub 100 MB)
-#    kai pithanws me periorismous xrhshs. Menoun mono topika.
+# 3. Data: large files (power_data.xlsx = 214 MB > GitHub's 100 MB limit)
+#    and possibly subject to usage restrictions. Kept locally only.
 01_data/
 
-# 4. Apotelesmata kai montela: DEN dhmosieuontai (public repo).
-#    Periexoun metrikes ths PPC (pithanws DEH) kai paragontai apo ton kwdika.
+# 4. Results and models: NOT published (public repository).
+#    They contain PPC forecast metrics and are reproduced by the code.
 03_outputs/
 04_models/
 
-# 5. PDF (papers, ekfwnhsh): copyright / proswpika eggrafa
+# 5. PDFs (papers, thesis brief): copyright / private documents
 *.pdf
 
-# 6. Word lock files kai arxeia systhmatos
+# 6. Word lock files and OS files
 ~$*
 Thumbs.db
 desktop.ini
